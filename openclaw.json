@@ -1,0 +1,17 @@
+{
+  "agents": {
+    "defaults": {
+      "model": "anthropic/claude-opus-4-6"
+    }
+  },
+  "channels": {
+    "telegram": {
+      "botToken": "${TELEGRAM_BOT_TOKEN}"
+    }
+  },
+  "gateway": {
+    "controlUi": {
+      "enabled": true
+    }
+  }
+}

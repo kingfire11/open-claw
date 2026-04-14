@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: openclaw
+    env: docker
+    plan: starter
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: OPENCLAW_HOME
+        value: /root/.openclaw
+      - key: OPENCLAW_STATE_DIR
+        value: /root/.openclaw/state
+      - key: OPENCLAW_CONFIG_PATH
+        value: /root/.openclaw/openclaw.json
+    disk:
+      name: openclaw-data
+      mountPath: /root/.openclaw/state
+      sizeGB: 10
